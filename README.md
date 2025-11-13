@@ -24,12 +24,6 @@
 
 ---
 
-## DATA 및 용량이 큰 자료
-### LINK: https://drive.google.com/drive/folders/1J5JiHwfQ3bnowWdmZoiNV7gGs9-GPEbo?usp=drive_link
-6/30 삭제 예정
-
----
-
 ## 디렉토리 아키텍쳐
 
 ```
@@ -87,6 +81,28 @@ train_images - 훈련 데이터(이미지)
 train_annotations - 훈련 데이터(annotation)
 
 test_images - 테스트 데이터(이미지)
+
+---
+
+## 나의 역할
+
+전처리 및 모델 실험 담당: 
+ - COCO/JSON 형식 데이터를 YOLO 형식으로 전처리하는 코드 작성, 데이터 증강(augmentation)
+ - 하이퍼파라미터(이미지 사이즈, batch, epochs, lr, optimizer 등) 탐색 및 실험
+
+---
+
+## 모델별 성능 비교
+
+### YOLOv8계열
+
+mAP50 ≈ 0.977
+
+### YOLOv11x
+
+mAP50 = 0.9950
+
+mAP50-95 = 0.9881
 
 ---
 
